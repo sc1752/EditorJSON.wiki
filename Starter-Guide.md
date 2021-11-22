@@ -29,6 +29,13 @@ Text edit mode, powered by WxPython's StyledTextctrl, provides basic text editin
   - Search
   - Built in Edit Context Menu
 
+### Text View Limitations
+- Custom color scheme 
+- Text replace capabilities
+- Brace highlight and suggestion
+- JSON parent folding and unfolding capabilities
+- Limited error indicator
+
 ## Tree Editing Mode
 ![Tree View Editor](https://github.com/sc1752/EditorJSON/raw/main/image/TreeView.png)
 
@@ -49,4 +56,28 @@ Editing options can be accessed by select an item and then right click to open c
   - **Note** Values cannot by set for certain value types such as null, Object and Array. Boolean Value type accepts any casing of true, false.
 - Delete Item ![Delete Item](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_delete.png)
   - Delete selected item and all of its contents.
+
+### Tree View Limitations
+- Currently no copy and paste, drag and drop supports
+- No batch editing capabilities
+- No search and replace capabilities 
+- No Modified file detection
+
+## Switching between Text and Tree Editing Mode
+To switch between views, simply click on the desired **Editor View**![](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_json.png) or **Tree View**![](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_treeview.png). Once switched, data in the current view will be converted to the other view format, for example from JSON Object to JSON Text and vice versa. The conversion is handed using python's built in JSON Encoder and Decoder, therefore some text formatting may be lost. 
+
+Text and Tree editing mode can be toggled anytime, with the exception when JSON text contains error. All format errors must be fixed before views can be switched.
+
+## Loading and Saving Files
+File save information are indicated in the application title. As seen in this screenshot ![](https://github.com/sc1752/EditorJSON/raw/main/image/title.png), SampleJSON.json exist however the * suggest document contains unsaved changes. All new and never saved documents will be title Untitled JSON. 
+**Note**: Tree View does not have modification detection. 
+
+### Shortcuts
+The following actions can be accessed from Main Menu or by using keyboard short cuts
+- New (Ctrl + N)
+- Open (Ctrl + O)
+- Save (Ctrl + S)
+  - Only prompt save dialogue during the first save
+- Save As (Ctrl + Shift + S)
+  - always prompt save dialogue
 
