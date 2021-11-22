@@ -1,0 +1,52 @@
+Welcome to the Editor JSON wiki!
+
+# Introduction 
+EditorJSON is a free-to-use desktop JSON editor/viewer powered by wxPython and built-in python JSON Module. 
+
+# Download
+Please find Windows 10 executable under release 
+
+# User Guide
+EditorJSON provide two editing modes: JSON Text view and Tree View. 
+## Text Editing Mode
+![Text View Editor](https://github.com/sc1752/EditorJSON/raw/main/image/TextView.png)
+
+Text edit mode, powered by WxPython's StyledTextctrl, provides basic text editing capabilities along with some JSON formatting options. 
+- Undo ![Undo](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_undo.png)
+  - Undo previous text input
+- Redo ![Redo](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_redo.png)
+  - Redo previous text input
+- Pretty Format ![Pretty Format](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_formatted.png)
+  - Pretty format current document. 
+  - Note: EditorJSON uses json module to decode and then re-encode the text into formatted JSON text with 4 spaces indentation
+- Compact Format![Compact Format](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_compact.png)
+  - Compact format current document. 
+  - Note: EditorJSON uses json module to decode and then re-encode the text into formatted JSON text no indentation and tight separators.
+- Validate JSON ![Validate](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_validate.png)
+  - Validate JSON text in the editor. This is also done through python's built-in JSON decoder module. Returned line, column information will be marked. 
+- Additional Text Editor capabilities
+  - Copy, Cut and Paste
+  - Search
+  - Built in Edit Context Menu
+
+## Tree Editing Mode
+![Tree View Editor](https://github.com/sc1752/EditorJSON/raw/main/image/TreeView.png)
+
+Tree view editor, powered by WxPython's TreeListCtrl, provides easy-to-understand visualization of JSON data hierarchy and basic editing capabilities of appending/ deleting new items, as well as editing existing entries' Property Name, value and value types. 
+
+Editing options can be accessed by select an item and then right click to open context menu or using over head buttons. 
+- Expand All ![Expand All](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_expand.png)
+  - Expand all parent tabs
+- Collapse All ![Collapse All](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_collaspe.png)
+  - Collapse all parent tabs
+- Insert Item ![Insert Item](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_insert.png)
+  - Insert a new item after the selected item. If nothing is selected, new item will be inserted after the last child of the root.  
+- Append Child Item ![Append Child](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_addchild.png)
+  - Append a child item under the selected item. If nothing is selected, new item will be appended as the last child of the root.
+  - **Note** Child can only be appended to under Object and Array types. 
+- Edit Item ![Edit Item](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_edit.png)
+  - Edit selected item's Property Name, Value and value types.
+  - **Note** Values cannot by set for certain value types such as null, Object and Array. Boolean Value type accepts any casing of true, false.
+- Delete Item ![Delete Item](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_delete.png)
+  - Delete selected item and all of its contents.
+
