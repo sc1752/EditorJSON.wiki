@@ -33,7 +33,7 @@ Text edit mode, powered by WxPython's StyledTextctrl, provides basic text editin
 - Search Text ![Search](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_search.png)
   - Search for text within the text editor. 
 - Validate JSON ![Validate](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_validate.png)
-  - Toggle to turn JSON Validation check on and off. The validation is also done through python's built-in JSON decoder modulem. Errored line, column information will be marked in the editor. 
+  - Toggle to turn JSON Validation check on and off. The validation is also done through python's built-in JSON decoder module. Errored line, column information will be marked in the editor. 
 - Additional Text Editor capabilities
   - Copy, Cut and Paste
   - Search
@@ -49,7 +49,7 @@ Text edit mode, powered by WxPython's StyledTextctrl, provides basic text editin
 ## Tree Editing Mode
 ![Tree View Editor](https://github.com/sc1752/EditorJSON/raw/main/image/TreeView.png)
 
-Tree view editor, powered by WxPython's TreeListCtrl, provides easy-to-understand visualization of JSON data hierarchy and basic editing capabilities of appending/ deleting new items, as well as editing existing entries' Property Name, value and value types. 
+Tree view editor, powered by WxPython's TreeListCtrl, provides easy-to-understand visualization of JSON data hierarchy and basic editing capabilities of appending/ deleting new items, as well as editing existing entries' `Property Name`, `Value` and `Value Types`. 
 
 Editing options can be accessed by select an item and then right click to open context menu or using over head buttons. 
 - Expand All ![Expand All](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_expand.png)
