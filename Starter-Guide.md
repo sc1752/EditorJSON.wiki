@@ -74,13 +74,16 @@ Editing options can be accessed by select an item and then right click to open c
 - No Modified file detection
 
 ## Switching between Text and Tree Editing Mode
-To switch between views, simply click on the desired **Editor View**![](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_json.png) or **Tree View**![](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_treeview.png). Once switched, data in the current view will be converted to the other view format, for example from JSON Object to JSON Text and vice versa. The conversion is handed using python's built in JSON Encoder and Decoder, therefore some text formatting may be lost. 
+To switch between views, simply click on the desired **Editor View**![](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_json.png) or **Tree View**![](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_treeview.png). 
+
+Once switched, data in the current view will be converted to the other view format, for example from JSON Object to JSON Text and vice versa. The conversion is handed using python's built in JSON Encoder and Decoder, therefore some text formatting may be lost. 
 
 Text and Tree editing mode can be toggled anytime, with the exception when JSON text contains error. All format errors must be fixed before views can be switched.
 
 ## Loading and Saving Files
-File save information are indicated in the application title. As seen in this screenshot ![](https://github.com/sc1752/EditorJSON/raw/main/image/title.png), SampleJSON.json exist however the * suggest document contains unsaved changes. All new and never saved documents will be title Untitled JSON. 
-**Note**: Tree View does not have modification detection. 
+File save information are indicated in the application title. As seen in this screenshot ![](https://github.com/sc1752/EditorJSON/raw/main/image/title.png), SampleJSON.json exist however the * suggest document contains unsaved changes. All new and never saved documents will be titled as `Untitled JSON`. 
+
+**Note**: Edits made in Tree view are not detected as document modifications. 
 
 ### Shortcuts
 The following actions can be accessed from Main Menu or by using keyboard short cuts
