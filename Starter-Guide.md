@@ -9,7 +9,7 @@ Please find latest release 0.5.0 under [Release](https://github.com/sc1752/Edito
 # User Guide
 EditorJSON provide two editing modes: JSON Text view and Tree View. 
 ## Text Editing Mode
-
+![Text View Editor](https://github.com/sc1752/EditorJSON/raw/main/image/TextView.png)
 
 Text edit mode, powered by WxPython's StyledTextctrl, provides basic text editing capabilities along with some JSON formatting options. 
 - Undo ![Undo](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_undo.png)
