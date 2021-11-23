@@ -1,10 +1,18 @@
 Welcome to the Editor JSON wiki!
 
 # Introduction 
-EditorJSON is a free-to-use desktop JSON editor/viewer powered by wxPython and built-in python JSON Module. 
+EditorJSON is a free-to-use desktop [JSON](https://www.json.org/json-en.html) editor tool that provide a text editor and a tree view/editor. It is powered by [wxPython](https://www.wxpython.org/) and built-in python JSON Module. 
 
-# Download
-Please find latest release 0.5.0 under [Release](https://github.com/sc1752/EditorJSON/releases/tag/release).
+# Running EditorJSON
+Please find latest release 0.5.0 under [Release page](https://github.com/sc1752/EditorJSON/releases/tag/release). There are a couple ways of running the tool:
+- Download Windows Executable (.exe) from [Release page](https://github.com/sc1752/EditorJSON/releases/tag/release)
+  - The Windows executable is packaged using [PyInstaller](https://pyinstaller.readthedocs.io/en/stable/index.html).
+- Running using Python3
+  1. Fetch the project by [downloading release zip archive](https://github.com/sc1752/EditorJSON/releases/tag/release) or clone `git clone https://github.com/sc1752/EditorJSON.git`
+  2. Install project dependencies
+      - Python 3.9+
+      - wxPython 4.1.
+  3. With all dependency installed, execute the following comment to run EditorJSON: `python3 /path/to/EdtiorJSON.py`
 
 # User Guide
 EditorJSON provide two editing modes: JSON Text view and Tree View. 
