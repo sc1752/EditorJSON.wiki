@@ -4,7 +4,7 @@ Welcome to the Editor JSON wiki!
 EditorJSON is a free-to-use desktop JSON editor/viewer powered by wxPython and built-in python JSON Module. 
 
 # Download
-Please find Windows 10 executable under release 
+Please find latest release 0.5.0 under [Release](https://github.com/sc1752/EditorJSON/releases/tag/release).
 
 # User Guide
 EditorJSON provide two editing modes: JSON Text view and Tree View. 
@@ -22,8 +22,10 @@ Text edit mode, powered by WxPython's StyledTextctrl, provides basic text editin
 - Compact Format![Compact Format](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_compact.png)
   - Compact format current document. 
   - Note: EditorJSON uses json module to decode and then re-encode the text into formatted JSON text no indentation and tight separators.
+- Search Text ![Search](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_search.png)
+  - Search for text within the text editor. 
 - Validate JSON ![Validate](https://github.com/sc1752/EditorJSON/raw/main/icon/btn_validate.png)
-  - Validate JSON text in the editor. This is also done through python's built-in JSON decoder module. Returned line, column information will be marked. 
+  - Toggle to turn JSON Validation check on and off. The validation is also done through python's built-in JSON decoder modulem. Errored line, column information will be marked in the editor. 
 - Additional Text Editor capabilities
   - Copy, Cut and Paste
   - Search
